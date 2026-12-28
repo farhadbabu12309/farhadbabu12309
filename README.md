@@ -85,6 +85,53 @@ Real work you can check right now. Before you hire anyone, you should see their 
 | [currency-converter.py](https://github.com/farhadbabu12309/python-automation-tools/blob/main/currency-converter.py) | Converts prices between currencies with live rates. |
 | [pdf-to-text.py](https://github.com/farhadbabu12309/python-automation-tools/blob/main/pdf-to-text.py) | Turns a PDF into editable text in seconds. |
 
+## 💼 Sample Projects
+
+Portfolio samples from my Fiverr profile — landing pages, designs and YouTube SEO work.
+
+### Landing Page Designs
+
+- [Fitness Coaching Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDk1ODI2N2I5N2EzY2E1N2FmYTEz) — High-converting WordPress landing page for a fitness coach, built with Elementor; mobile responsive.
+- [Online Course Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDk1ZTllOWQ3NjA5NDc0MDlmMTdm) — Landing page for an online course with email signup, instructor intro and curriculum.
+- [Restaurant Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDk5NWM1Yzg1MDRjZTQzZTdmMTRm) — WordPress landing page with online table booking and menu highlights.
+- [Real Estate Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDk5YmM3MjM4Y2M5OGY2MjJlZTc4) — Property search, featured listings and lead capture form.
+- [SaaS Software Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDlhMjI2N2I5N2EzY2E1N2FmYjBl) — Product dashboard showcase, free trial call-to-action and social proof.
+- [E-commerce Product Landing Page](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDlhODE3MjM4Y2M5OGY2MjJlZWFk) — Product landing page for wireless headphones with pricing, ratings and buy now button.
+- [Dental Clinic Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDlhZGI2N2I5N2EzY2E1N2FmYjI4) — Appointment booking, services overview and patient-friendly content.
+- [Law Firm Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDliMzQ1Yzg1MDRjZTQzZTdmMWUy) — Free consultation booking, practice areas and attorney profiles.
+- [Travel Agency Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDliOGVlOWQ3NjA5NDc0MDlmMjk4) — Destination showcase, trip search and booking call-to-action.
+- [Beauty Salon Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDliZTg3MjM4Y2M5OGY2MjJlZWQ2) — Online booking, service price highlights and elegant design.
+- [Business Coaching Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGI4YjdlOWQ3NjA5NDc0MDlmNWZm) — Free call booking, testimonials and clear value proposition.
+- [Mobile App Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGI5MGVlOWQ3NjA5NDc0MDlmNjAx) — Phone mockups, app store download buttons and feature highlights.
+- [Conference Event Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGI5NjU2N2I5N2EzY2E1N2FmZWI2) — Countdown timer, speaker lineup and ticket booking section.
+- [Physiotherapy Clinic Landing Page](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGI5YmM1Yzg1MDRjZTQzZTdmNTEx) — Online assessment booking, treatment list and patient testimonials.
+- [Plumbing Services Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGJhMTZlMzQ1NTE2NmVkZWExNThm) — Click-to-call phone number, free quote form and service list.
+- [Wedding Photographer Landing Page](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGJhNmFlOWQ3NjA5NDc0MDlmNjJh) — Gallery showcase, date availability check and booking inquiry form.
+- [Landing Page Design](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIzMmE5YTQ3ZDg0NjVmYjAyMzE3NTFi) — Concept/sample project (Dec 2026): landing page for an educational website "Poralekha Lab". (sample project)
+
+### Design & Resumes
+
+- [Social Media Post Designs](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDk2NTk1Yzg1MDRjZTQzZTdmMGIz) — Instagram and Facebook post designs for small businesses.
+- [ATS Resume Designs](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZDk2Y2U3MjM4Y2M5OGY2MjJlZGM3) — ATS-friendly resume and CV designs.
+- [Instagram and Facebook Post Designs](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGJjOWY2N2I5N2EzY2E1N2FmZjBj) — Post designs for food, fashion, gym, coffee, tech and travel brands.
+
+### YouTube SEO
+
+- [YouTube Video SEO Optimization](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGJhYmY1Yzg1MDRjZTQzZTdmNTIy) — Keyword-rich titles, optimized descriptions and researched tags.
+- [YouTube Channel Growth SEO](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGJiMTdlMzQ1NTE2NmVkZWExNWIx) — SEO titles, descriptions, tags and thumbnail guidance.
+- [YouTube Keyword Research](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGJiN2JlMzQ1NTE2NmVkZWExNWI4) — Low-competition, high-search-volume topics for videos.
+- [YouTube Thumbnail and Title Optimization](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGJiZTU2N2I5N2EzY2E1N2FmZWVj) — Thumbnail and title optimization to raise click-through rate.
+- [YouTube Channel SEO Audit](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIxZGJjNDVhZWUwNTNkN2QzZDdlZWQ0) — Full channel SEO audit with actionable recommendations.
+
+### Websites & Tools
+
+- [WordPress Business Website](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIzMmFhMDE3ZDg0NjVmYjAyMzE3NTJj) — Concept/sample project (Dec 2026). (sample project)
+- [Custom Web Development](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIzMmFhNGIyNjhhNmU0N2ZjMWRiZjQ3) — Concept/sample project (Dec 2026). (sample project)
+- [Python Automation Tools](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIzMmFhOWU3ZDg0NjVmYjAyMzE3NTRm) — Concept/sample project (Dec 2026); live preview: https://farhadbabu12309.github.io/python-automation-tools/ (sample project)
+- [Website Tools Sample Project](https://www.fiverr.com/users/sfbdcom2/portfolio/NmIzMmFhZjJlNTUwZmViNGI4Njk0NjFm) — Concept/sample project (Dec 2026); live preview: https://farhadbabu12309.github.io/python-automation-tools/ (sample project)
+
+See the full portfolio on Fiverr: https://www.fiverr.com/users/sfbdcom2/portfolio
+
 ## How It Works
 
 Ordering is simple. No long forms, no waiting around. Four steps from your idea to a live website.
